@@ -1,80 +1,78 @@
-![Abstract data workflow moving from structured inputs through automation to analytical outputs](assets/profile-banner.png)
+![A workflow from structured inputs through automation to analytical outputs](assets/profile-banner.png)
 
 # Hi, I'm Ryan Yu
 
-I'm moving deeper into **AI automation and data analysis**. I like taking work
-that is repetitive, messy, or easy to get wrong and turning it into something
-clearer and genuinely useful.
+I build **AI workflows, interactive maps, and data tools**. My background in urban planning shapes how I approach software: understand the source material, make complex information usable, and keep the result open to inspection.
 
-A lot of my earlier work grew out of maps and interactive visualization. I
-still enjoy that side of things, but these days I am just as interested in what
-happens behind the interface: where the data came from, what the automation can
-actually be trusted to do, and how to keep a useful record of the result.
+Based in Singapore · Studying Applied Artificial Intelligence at NTU<br>
+[LinkedIn](https://www.linkedin.com/in/qiushi-yu-ryan/) · [All repositories](https://github.com/raederhans?tab=repositories)
 
-中文：我现在主要在做 AI 自动化和数据分析。比起堆概念，我更喜欢把麻烦、重复、容易出错的流程做成真正能用的工具。
+中文：我主要做 AI 自动化、交互地图和数据工具，关注从原始资料到可用产品的完整过程。
 
-`AI Automation` · `Data Analysis` · `Product Engineering`
+`AI & Automation` · `Geospatial & Data` · `Product Engineering`
 
 ## Selected work
+
+Four projects I am focusing on, from creative map editing to evidence review and supervised automation.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/raederhans/ApplyPilot">ApplyPilot Local</a></h3>
-      <p><strong>AI automation · Python · SQLite · Playwright</strong></p>
-      <p>This is the project I am spending the most time on right now. It brings
-      job discovery, fit analysis, application materials, browser assistance,
-      and status tracking into one local workspace.</p>
-      <p>It is still growing. I am especially interested in making the automation
-      more capable without pretending uncertainty, privacy, or human decisions
-      have disappeared. It is an independent continuation of the inactive
-      upstream project.</p>
+      <h3><a href="https://github.com/raederhans/scenario-forge">Scenario Forge</a></h3>
+      <p><strong>Political maps &amp; alternate-history scenarios</strong></p>
+      <p>A browser workbench for editing borders, styling maps, and building scenarios. Start with an editable Europe sample, then save a project or export an image.</p>
+      <p><strong>Engineering:</strong> I develop the scenario editor, map-rendering interactions, styling controls, and save/load and export workflows.</p>
+      <p><code>JavaScript</code> <code>Python</code> <code>D3.js</code> <code>Canvas</code> <code>TopoJSON</code></p>
+      <p><a href="https://raederhans.github.io/scenario-forge/app/?sample=hoi4-1936-europe-briefing&amp;view=guide">Open editable sample →</a> · <a href="https://github.com/raederhans/scenario-forge">Source</a><br><sub>Browser application · Cloud saves and community are local previews.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/raederhans/scenario-forge">Scenario Forge</a></h3>
-      <p><strong>JavaScript · Python · Geospatial tooling</strong></p>
-      <p>This started from a fairly specific wish: I wanted a better way to edit
-      political maps and build alternate-history scenarios in the browser. It
-      has since grown into a much larger map and storytelling workbench.</p>
-      <p><a href="https://raederhans.github.io/scenario-forge/">Open the live demo</a></p>
+      <h3>LawAI</h3>
+      <p><strong>Case materials &amp; evidence-linked review</strong></p>
+      <p>A document-review workspace that connects case materials, source references, reviewer decisions, and exported work records.</p>
+      <p><strong>Engineering focus:</strong> Case organization, source-linked review, and follow-up tracking. Built on an existing document-audit engine, with its original authorship retained.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code></p>
+      <p><a href="docs/cases/lawai.md">Read project overview →</a><br><sub>Private project · Saved demo analysis is separate from new model runs.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/raederhans/engagement-project">Philadelphia Crime Dashboard</a></h3>
-      <p><strong>Data analysis · MapLibre GL JS · Chart.js · Turf</strong></p>
-      <p>A bilingual project for exploring Philadelphia crime data and spatial
-      patterns, plus a Route Safety Diary prototype. It also pushed me to think
-      more carefully about what public data can and cannot honestly tell us.</p>
+      <h3><a href="https://github.com/raederhans/engagement-project">Philadelphia Urban Evidence Lab</a></h3>
+      <p><strong>Historical incidents &amp; spatial exploration</strong></p>
+      <p>An interactive application for exploring Philadelphia incident data, comparing areas, and checking the coverage behind a result.</p>
+      <p><strong>Engineering:</strong> I work across data preparation, spatial analysis, map and chart interactions, and visible data-quality and uncertainty states.</p>
+      <p><code>JavaScript</code> <code>Python</code> <code>MapLibre GL JS</code> <code>Chart.js</code> <code>Turf.js</code></p>
+      <p><a href="https://raederhans.github.io/engagement-project/">Explore the application →</a> · <a href="https://github.com/raederhans/engagement-project">Source</a><br><sub>Historical evidence · No live safety predictions or route recommendations.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/raederhans/KARDS-DIY-GENERATOR">KARDS Card Forge</a></h3>
-      <p><strong>TypeScript · React · Vite · Canvas 2D</strong></p>
-      <p>A side project for making custom card faces in the browser. I used it to
-      explore Canvas rendering, local files, visual comparison, and the small
-      interaction details that make a creative tool pleasant to use.</p>
-      <p><a href="https://kards-card-forge.vercel.app/">Open the app</a></p>
+      <h3><a href="https://github.com/raederhans/ApplyPilot">CapyPilot</a></h3>
+      <p><strong>A local career workflow, built on ApplyPilot</strong></p>
+      <p>Brings opportunity discovery, fit analysis, application materials, browser assistance, and status tracking into one local workspace.</p>
+      <p><strong>Engineering:</strong> My independent continuation focuses on supervised workflows, truthful material preparation, validation, and reconciliation of submission receipts.</p>
+      <p><code>Python</code> <code>Typer</code> <code>SQLite</code> <code>Playwright</code></p>
+      <p><a href="https://github.com/raederhans/ApplyPilot#product-workflow">See the workflow →</a> · <a href="https://github.com/raederhans/ApplyPilot">Source</a><br><sub>Beta · CLI-first, with a read-only dashboard.</sub></p>
     </td>
   </tr>
 </table>
 
-## A few data projects
-
-I also enjoy analysis work where the source, cleaning decisions, and limits are
-part of the result rather than footnotes added at the end.
-
-- **[NYPD Temporal Analysis](https://github.com/raederhans/ca6002-nypd-temporal-analysis)** — a reproducible audit, conservative cleaning pipeline, and temporal exploration of an official public dataset.
-- **[Nightlight Disaster Observatory](https://github.com/raederhans/nightlight-disaster-dashboard)** — an aggregate-only research portfolio exploring disaster recovery, nighttime lights, and recorded electricity outages.
-
 ## What I work with
 
-- **Automation:** Python, Typer, SQLite, Playwright, local-first workflows, and human review where it actually matters.
-- **Analysis:** pandas, Jupyter, source audits, careful cleaning, reproducible pipelines, and validation.
-- **Interfaces and visualization:** JavaScript, TypeScript, React, Vue, Vite, MapLibre GL JS, Chart.js, Turf, and Canvas 2D.
-- **Keeping things dependable:** tests, GitHub Actions, release checks, and clear boundaries between a demo and something ready for real use.
+| Area | Tools | Where I use them |
+| --- | --- | --- |
+| AI & automation | Python, Typer, Playwright, OpenAI Agents SDK | Supervised workflows, document review, browser assistance |
+| Applications | React, TypeScript, FastAPI, SQLite | Review workspaces, local state, application services |
+| Maps & visualization | D3.js, Canvas, MapLibre GL JS, Chart.js, Turf.js | Scenario editing, spatial exploration, linked views |
+| Data & reliability | pandas, Jupyter, pytest, GitHub Actions | Source audits, reproducible analysis, validation and release checks |
 
-## What I'm working on now
+## Collaboration & other work
 
-- Giving ApplyPilot Local a more useful analytical workbench and more capable, honest automation.
-- Doing more analysis projects where the full path from source data to conclusion can be reproduced.
-- Keeping maps and interactive visualization in the mix whenever they make the data easier to understand.
+**[StashSeek](https://github.com/deequoique/stashseek)** — team project for organizing and searching saved videos. My contribution spans the frontend experience, account linking, library and AI search, and browser companion. [Merged contribution: PR #21](https://github.com/deequoique/stashseek/pull/21).
+
+<details>
+<summary>More projects: creative tools, product case studies, and data analysis</summary>
+
+- **[KARDS Card Forge](https://github.com/raederhans/KARDS-DIY-GENERATOR)** — a browser-based custom card tool exploring Canvas rendering, local files, and visual comparison. Unofficial fan project; source-available.
+- **[Harbour Lights](https://github.com/raederhans/harbour-lights-mvp)** — a donor-management case-study MVP with fictional sample data.
+- **[NYPD Temporal Analysis](https://github.com/raederhans/ca6002-nypd-temporal-analysis)** — a reproducible source audit, conservative cleaning pipeline, and temporal exploration of public data.
+- **[Nightlight Disaster Observatory](https://github.com/raederhans/nightlight-disaster-dashboard)** — aggregate research on disaster recovery, nighttime lights, and recorded electricity outages.
+
+</details>
