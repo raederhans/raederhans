@@ -44,7 +44,7 @@ Four projects I am focusing on, from creative map editing to evidence review and
       <p><a href="https://raederhans.github.io/engagement-project/">Explore the application →</a> · <a href="https://github.com/raederhans/engagement-project">Source</a><br><sub>Historical evidence · No live safety predictions or route recommendations.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/raederhans/ApplyPilot">CapyPilot</a></h3>
+      <h3><a href="https://github.com/raederhans/ApplyPilot">AutoJobApply</a></h3>
       <p><strong>A local career workflow, built on ApplyPilot</strong></p>
       <p>Brings opportunity discovery, fit analysis, application materials, browser assistance, and status tracking into one local workspace.</p>
       <p><strong>Engineering:</strong> My independent continuation focuses on supervised workflows, truthful material preparation, validation, and reconciliation of submission receipts.</p>
