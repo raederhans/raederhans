@@ -56,9 +56,11 @@ Shown with a fictional sample case and public case summaries. Built on an existi
 
 A political map studio for alternate history and worldbuilding, with two browser editors: five starting worlds (Modern World, HOI4 1936 and 1939, TNO 1962, blank), and HGO 1936 with 11,894 states and 20,782 provinces. Export PNG or JPG at up to 4×, in English or Chinese.
 
+<a href="https://raederhans.github.io/scenario-forge/"><img src="assets/projects/sf-landing.webp" alt="Scenario Forge landing page: a TNO 1962 map of Europe under a 1936 to 1962 history slider"></a>
+
 <table>
   <tr>
-    <td width="50%"><img src="assets/projects/sf-workspace.webp" alt="Scenario Forge editor showing a TNO 1962 world map with the colour library"></td>
+    <td width="50%"><img src="assets/projects/sf-workspace.webp" alt="Scenario Forge editor showing the TNO 1962 world map with the countries panel"></td>
     <td width="50%"><img src="assets/projects/sf-hgo-atlas.webp" alt="HGO Atlas showing the 1936 world pixel map with Chinese labels"></td>
   </tr>
   <tr>
