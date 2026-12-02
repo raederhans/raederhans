@@ -53,23 +53,44 @@ Shown with a fictional sample case and public case summaries. Built on an existi
 [![Stars](https://img.shields.io/github/stars/raederhans/scenario-forge?color=20B486)](https://github.com/raederhans/scenario-forge/stargazers)
 [![Open the editor](https://img.shields.io/badge/open-editor-175CD3)](https://raederhans.github.io/scenario-forge/app/?view=guide)
 [![Open HGO Atlas](https://img.shields.io/badge/open-HGO_Atlas-D17B55)](https://raederhans.github.io/scenario-forge/hgo/)
+[![Website](https://img.shields.io/badge/website-scenario_forge-5B6B7A)](https://raederhans.github.io/scenario-forge/)
 
-A political map studio for alternate history and worldbuilding, with two browser editors: five starting worlds (Modern World, HOI4 1936 and 1939, TNO 1962, blank), and HGO 1936 with 11,894 states and 20,782 provinces. Export PNG or JPG at up to 4×, in English or Chinese.
+A scenario-first map workbench for alternate history and strategy modding. Pick a starting world, paint it province by province, and turn it into a finished political map, all in the browser with nothing to install. Six scenarios ship with it: **Blank Map**, **Modern World**, **HOI4 1936**, **HOI4 1939**, **TNO 1962** and the regional **Russian Civil War 1919**, each with a sample project that opens ready to edit.
 
-<a href="https://raederhans.github.io/scenario-forge/"><img src="assets/projects/sf-landing.webp" alt="Scenario Forge landing page: a TNO 1962 map of Europe under a 1936 to 1962 history slider"></a>
+<a href="https://raederhans.github.io/scenario-forge/app/?view=guide"><img src="assets/projects/sf-workspace.webp" alt="Scenario Forge editor: TNO 1962 Europe with Germany selected and the inspector open"></a>
+
+- **Paint and own territory.** Paint regions one by one or quick-fill whole areas; register new countries, move capitals, and draw releasable countries from their preset borders.
+- **Change the view, not the map.** Switch between country, faction and government-type map modes, and show modern place names next to the historical ones.
+- **Front lines and strategic annotation.** Country names follow the territory you actually paint. Draw editable front lines, attack arrows and curved map text, or drop in each scenario's preset defensive lines, front lines and unit deployments.
+- **Read the scenario's own data.** Shade historical scenarios by starting population, resources, core territory or factories, and add roads, rail, terrain, rivers, night lights and ocean depth.
+- **Keep and share your work.** Projects autosave and save as files; export PNG or JPG at up to 4×, or share an editable project by link. English and Chinese interface.
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/projects/sf-workspace.webp" alt="Scenario Forge editor showing the TNO 1962 world map with the countries panel"></td>
+    <td colspan="2"><img src="assets/projects/sf-map-modes.webp" alt="HOI4 1939 Europe twice: coloured by country, and coloured by faction"></td>
+  </tr>
+  <tr>
+    <td colspan="2">One map, two questions: HOI4 1939 by country and by faction.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/projects/sf-labels-lines.webp" alt="HOI4 1939 Europe with the Maginot and Stalin lines and curved map lettering"></td>
+    <td width="50%"><img src="assets/projects/sf-scenario-data.webp" alt="HOI4 1936 Europe shaded by starting factory count, with a legend"></td>
+  </tr>
+  <tr>
+    <td>Preset defensive lines and curved map text.</td>
+    <td>Starting factories in HOI4 1936, from the scenario's own data.</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/projects/sf-rcw-1919.webp" alt="Russian Civil War 1919: the former Russian Empire split between Red, White and regional governments"></td>
     <td width="50%"><img src="assets/projects/sf-hgo-atlas.webp" alt="HGO Atlas showing the 1936 world pixel map with Chinese labels"></td>
   </tr>
   <tr>
-    <td>Scenario Forge · vector political maps</td>
-    <td>HGO Atlas · the mod's native pixel map</td>
+    <td>Russian Civil War 1919, the newest regional scenario.</td>
+    <td>HGO Atlas, a second editor for the HGO mod's native pixel map: 11,894 states, 20,782 provinces.</td>
   </tr>
 </table>
 
-`JavaScript` `Python` `D3.js` `Canvas` `TopoJSON`
+`JavaScript` `Python` `D3.js` `Canvas` `WebGL` `TopoJSON`
 
 ### [Philadelphia Urban Evidence Lab](https://github.com/raederhans/engagement-project)
 
@@ -104,4 +125,4 @@ A political map studio for alternate history and worldbuilding, with two browser
 **Maps & visualisation:** D3.js · Canvas · MapLibre GL JS · Turf.js · Chart.js<br>
 **Data & reliability:** pandas · Jupyter · pytest · GitHub Actions
 
-<sub>Last updated October 2026.</sub>
+<sub>Last updated December 2026.</sub>
